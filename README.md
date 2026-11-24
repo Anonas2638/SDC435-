@@ -24,3 +24,11 @@ This Python application uses PyMongo to perform CRUD operations on the Amazon Mo
 **Assignment:** 2.5 Performance Assessment - Python Application Accessing a Document Database
 
 
+## Week 3 – Performance Assessment 3.5
+
+**File:** PA3_5_Cassandra.py
+
+This Python application uses the Cassandra driver to perform CRUD operations on a column family database. It creates the Amazon keyspace, imports JSON data into the Reviews and ProductCategories tables, and provides an interactive menu for retrieving data, counting reviews, executing CQL SELECT statements, modifying table columns, deleting tables, and deleting the keyspace.
+
+
+
